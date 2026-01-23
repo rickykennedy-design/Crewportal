@@ -1,0 +1,7 @@
+{
+  "name": "Crew Portal | Stage Crew Scotland",
+  "description": "The official crew portal for Stage Crew Scotland. Register, manage shifts, and complete safety certifications.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
